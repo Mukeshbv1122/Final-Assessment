@@ -1,0 +1,104 @@
+# ----------------------
+# .NET / C# Backend
+# ----------------------
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.config
+*.dbmdl
+*.bak
+*.log
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Rider
+.idea/
+
+# Publish folders
+publish/
+out/
+artifacts/
+
+# ----------------------
+# Angular / Node Frontend
+# ----------------------
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+tmp/
+out-tsc/
+coverage/
+
+# IDE / Editors
+.vscode/
+*.swp
+*.swo
+
+# Angular build cache
+.angular/
+
+# Environment files
+*.env
+*.local
+.env.*.local
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----------------------
+# OS Specific
+# ----------------------
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ----------------------
+# Others
+# ----------------------
+
+# Logs
+*.log
+
+# Optional: lock files if you don’t want to commit them
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
